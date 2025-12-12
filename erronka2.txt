@@ -1,0 +1,45 @@
+Erronka
+
+Web orrialdea
+- web orrialdearen kasu diagrama egin.
+- aukeratu taldeko ze web orrialde erabiliko dugun.
+- ikasi php-ak egiten.
+- aztertu sartu behar zaizkion aldaketak.
+- nola egin php-ak aztertu datu basera egituratuta.
+- Egin konexioa web orrialdearekin.
+- php simpleak egin(filtroak).
+- php komplexuak egin.
+- Komentarioak jarri denok ulertzeko.
+
+Datu basea
+- aztertu datu basea nolakoa izango den.
+- aukeratu taldeko ze datu base erabiliko dugun edo berri bat egingo dugun.
+- Taulak aztertu eta loturak egin.
+- Aztertu aplikazion egindako ekintzak datu basean eragiten dutela.
+- Aztertu web orrialdean egindako ekintzak datu basean eragiten dutela.
+
+Aplikazioa
+- aplikazioaren kasu diagrama egin.
+- aukeratu taldeko ze aplikazio erabiliko dugun.
+- aplikazioa datu basera egituratu.
+- aplikazioa pasa OBP-ra.
+- Inprimakia egiteko funtzioa sartu.
+- Komentarioak jarri denok ulertzeko.
+
+Zerbitzaria
+- Datu basea zerbitzarira pasa.
+- Konfiguratu zerbitzaria eta konexioak.
+
+1.Astea ()
+2.Astea ()
+3.Astea ()
+
+
+
+Web orrialdea imaginazioa
+1.Bezeroak login egin baino lehenago aukera izango du orrialde batzuk ikustea eta hizkuntzak aldatzea baino ez erosketarik egitea, aukera izango du login edo erregistratzeko eta login egin ondoren edukiko du aukera erosteko eta bere karritora sartzeko, bestalde gehigarri bezala bere profila ikusteko aukera emango diogu eta erosi ondoren ticket bat bueltatuko diogu.
+2.Produktuen orrialdean agertuko zaio aukera produktu baten kantitate bat erosteari eta erostea sakatu ondoren hori gordeko da karritoan, aukera du beste produktu desberdin gehiago aukeratzea, gero karrito barnean aukera izango du produkturen bat kentzea edo bere kantitatea handitu edo murriztea eta ondoren ordaintzeko aukera izango du eta bueltatuko zaio ticket bat.
+
+
+
+
