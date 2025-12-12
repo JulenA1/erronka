@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="2.Erronka" company="" webLink="http://" view-date="2025-12-22" view-index="0" gantt-divider-location="351" resource-divider-location="300" version="3.3.3316" locale="es_ES">
+    <description/>
+    <view zooming-state="default:4" id="gantt-chart">
+        <field id="tpd3" name="Nombre" width="200" order="0"/>
+        <field id="tpd4" name="Fecha de inicio" width="75" order="1"/>
+        <field id="tpd5" name="Fecha de fin" width="75" order="2"/>
+        <field id="tpd15" name="Notas" width="20" order="3"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+        <option id="color.recent"><![CDATA[#ff3333 #6666ff #00ff33 #ccccff #000000 #cccccc #cc6600]]></option>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nombre" width="210" order="0"/>
+        <field id="1" name="Función" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="7" uid="a17ca69d68bc4b37bafdafdfe0064a70" name="Analisia" color="#6666ff" meeting="false" start="2025-11-28" duration="5" complete="0" expand="true">
+            <notes><![CDATA[Analisia: Proiektuaren beharrak aztertzen dira.]]></notes>
+            <task id="0" uid="eeb722a179264c63becde88d741488e6" name="Hasierako Analisia" color="#ccccff" meeting="false" start="2025-11-28" duration="5" complete="0" expand="true">
+                <notes><![CDATA[Gure proiektua hasi aurretik hasierako analisi bat egin beharko genuke. Horretarako hainbat pauso egin beharko genuke lehenago, adibidez: gant diagram egin eta diagramak egin.]]></notes>
+                <task id="2" uid="4b196f1bca13430f82cc2588c84cb08e" name="Gant diagrama egin" color="#00ff33" meeting="false" start="2025-11-28" duration="5" complete="0" expand="true">
+                    <notes><![CDATA[Gure erronkako lehen pausoa gant diagrama egitea izango da eta horretarako nola eta noiz egingo ditugu erronkako pausoak pentsatu eta diseinu bat egingo dugu.]]></notes>
+                </task>
+            </task>
+            <task id="12" uid="8b084eda6048474db3c42603e8d31f3e" name="Erronkaren Analisia" color="#00ff33" meeting="false" start="2025-11-28" duration="1" complete="0" expand="true">
+                <notes><![CDATA[Erronkan gauden partaideekin erronkari buruz analisi global bat egitea eta ondoren dant diagrama planifikatzea. Ze eredu mota erabiliko behar dugun zehaztuko dugu, printzipioz Eredu Inkrementala erabiliko beharko dugu.]]></notes>
+            </task>
+        </task>
+        <task id="8" uid="c185117b24584c40a77d3cd73178e30e" name="Diseinua" color="#6666ff" meeting="false" start="2025-12-05" duration="2" complete="0" expand="true">
+            <notes><![CDATA[Diseinua: Sistemaren egitura eta funtzionamendua planifikatzen da.]]></notes>
+            <task id="3" uid="b109dd7c9f5b4624ae3c4418408e1929" name="Diagramak" color="#ccccff" meeting="false" start="2025-12-05" duration="2" complete="0" expand="true">
+                <notes><![CDATA[Gant diagram bukato eta gero, gure web eta app-rako diagramak egingo ditugu. Web eta programarako erabilken kasu diagrama bakoitzarako eta app-rako klase diagrama bat.]]></notes>
+                <task id="4" uid="45eb9b0584494d14afcaa3103ccf0168" name="Diseinu Kontzeptuala" color="#00ff33" meeting="false" start="2025-12-05" duration="2" complete="0" expand="true">
+                    <notes><![CDATA[Gure datu-basea diseinu bat edukiko du eta horretarako datu basearen diseinu kontzeptual bat egingo dugo. Diseinua egin eta gero taulak hasiko gara sortzen.]]></notes>
+                </task>
+            </task>
+        </task>
+        <task id="9" uid="cb5d2fd5f6fc4fadace422be1ed002ba" name="Programazioa eta Martxan jartzea" color="#6666ff" meeting="false" start="2025-12-08" duration="48" complete="0" expand="true">
+            <notes><![CDATA[Programazioa eta Martxan jartzea: Aplikazio eta web-aren kodea garatzen da ondoren , softwarea probatu ondoren eta akatsak konpondu ondoren softwarea dagokion ingurunean martxan jartzea.]]></notes>
+            <task id="21" uid="5bacb641c7e3450a81b9282e40822876" name="Martxan-Jartzea" color="#ccccff" meeting="false" start="2026-02-02" duration="7" complete="0" expand="true">
+                <task id="22" uid="e800a873ea314baea39a66da2dfcba03" name="Egokitzea" color="#ff3333" meeting="false" start="2026-02-02" duration="7" complete="0" expand="true">
+                    <notes><![CDATA[Garatu eta gero program,web-a eta datu baseak behar diren tokian jarri eta martxan jarriko ditugu.]]></notes>
+                </task>
+            </task>
+            <task id="20" uid="19ab41aafe62408db82f7cad400abecb" name="Garapena" color="#ccccff" meeting="false" start="2025-12-08" duration="48" complete="0" expand="true">
+                <task id="16" uid="40fc728fedce4cd08498eaf821833d52" name="Enpleagarritasuna" color="#00ff33" meeting="false" start="2026-02-06" duration="4" complete="0" expand="true">
+                    <notes><![CDATA[Dokumentazioa eta presentazioak eskatzen diguten beharrekin betetzea eta egitea.]]></notes>
+                </task>
+                <task id="15" uid="84b6583d56af4b90b5a4da564bbad553" name="Jasangarritasuna" color="#00ff33" meeting="false" start="2026-01-30" duration="6" complete="0" expand="true">
+                    <notes><![CDATA[Jasangarritasunerako eta digitalizaziorako proiektuak egingo ditugu.]]></notes>
+                </task>
+                <task id="14" uid="ef6a4e1c8f6a44998649bd0aa15b0115" name="Ingelera" color="#00ff33" meeting="false" start="2026-01-28" duration="3" complete="0" expand="true">
+                    <notes><![CDATA[Gure web orrialdea ingelera pasatzeko opzio bat gehituko dugu eta gure presentazioko zati bat ingelesez aurkeztuko dugu horretarako egin beharko dugu.]]></notes>
+                </task>
+                <task id="1" uid="f7e113ac011545dc81833a7b60011054" name="Datu-Basea" color="#00ff33" meeting="false" start="2025-12-08" duration="8" complete="0" expand="true">
+                    <notes><![CDATA[Gure erronka datu guztiak gorde eta administratu ahal izateko, gure datu basea sortuko dugu.]]></notes>
+                    <task id="23" uid="1ff30264e4d544dc8a96b8a5d89b5718" name="Datuak" color="#ff3333" meeting="false" start="2025-12-09" duration="4" complete="0" expand="true">
+                        <notes><![CDATA[Erronkan erabili behar ditugun datu guztiak, sortu behar dugun datu basean sartuko eta den aongi dagoela konprobatuko dugu.]]></notes>
+                    </task>
+                    <task id="24" uid="d0d3e8e8e9df45359f4b65e9ce3ce33c" name="Klabeak eta erlazioak" color="#ff3333" meeting="false" start="2025-12-08" duration="8" complete="0" expand="true">
+                        <notes><![CDATA[Gure datu baseak dituen klabe foraneoak zehztu eta aplikatuko ditugu, ondoren erlazioak zehaztu eta egingo ditugu.]]></notes>
+                    </task>
+                </task>
+                <task id="6" uid="d9e3fc46595e4dd0b1bd47877e087b49" name="Java-Aplikazioa" color="#00ff33" meeting="false" start="2025-12-09" duration="45" complete="0" expand="true">
+                    <notes><![CDATA[Gure proiektuan langileentzako mahai gaineko aplikazio bat behar dugu, horretarako jav eta eclipse aplikazioa erabiliz, programa bat prestatuko dugu.]]></notes>
+                </task>
+                <task id="5" uid="b2e9c5d80dc54cd9b2095361d9b29281" name="Web-Orrialdea" color="#00ff33" meeting="false" start="2026-01-01" duration="29" complete="0" expand="true">
+                    <task id="19" uid="b0c35b7e2dc24f8aa261755507cd3009" name="Script-ak" color="#ff3333" meeting="false" start="2026-01-02" duration="27" complete="0" expand="true">
+                        <notes><![CDATA[Gure web orrialdea funtzioak eta mugimendua izateko jquery-a eta skriptak erabiliko ditugu.
+]]></notes>
+                    </task>
+                    <task id="18" uid="f221048419664b1584f927b32faaa089" name="HTML" color="#ff3333" meeting="false" start="2026-01-01" duration="29" complete="0" expand="true">
+                        <notes><![CDATA[Gure web-orrialdeko HTML parte garatuko dugu.]]></notes>
+                    </task>
+                    <task id="17" uid="0203cb80af2d4a8894dd6a2a67709dbc" name="CSS" color="#ff3333" meeting="false" start="2026-01-01" duration="14" complete="0" expand="true">
+                        <notes><![CDATA[Gure web orrialdeko css parte garatuko dugu web orrialdea ikusgarria eta erakargarrria ikusteko.
+]]></notes>
+                    </task>
+                </task>
+            </task>
+        </task>
+        <task id="11" uid="19d4c208993c42bf836dcf1814b8d59a" name="Mantentze-Lanak" color="#6666ff" meeting="false" start="2026-02-12" duration="12" complete="0" expand="true">
+            <notes><![CDATA[Mantentze lanak: Sistemaren akatsak konpondu eta hobekuntzak egiten dira.]]></notes>
+        </task>
+        <task id="13" uid="8bf6d946819447828c27849649c20055" name="Frogak" color="#6666ff" meeting="false" start="2026-02-09" duration="3" complete="0" expand="true">
+            <notes><![CDATA[Frogak: Sistemak eta dokumentazioa ondo funtzionatzen duela egiaztatzen da.]]></notes>
+        </task>
+    </tasks>
+    <resources/>
+    <allocations/>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>
